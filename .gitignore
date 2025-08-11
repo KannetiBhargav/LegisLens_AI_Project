@@ -1,0 +1,30 @@
+# Environment variables
+.env
+.env.example # Although .env.example contains placeholders, it's good practice to manage it.
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+rag_env/
+
+# Colab specific files
+.ipynb_checkpoints/
+*.ipynb # Generally good to ignore notebooks themselves if you're pushing a structured project
+
+# Local data / vector stores
+chroma_db/
+.chroma/
+*.db
+*.sqlite3
+
+# Logs
+*.log
+logs.txt
+
+# Any temporary or large files you don't want in Git
+*.tmp
+*.temp

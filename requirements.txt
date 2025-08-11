@@ -1,0 +1,17 @@
+langchain-google-genai
+langchain-community
+langchain-huggingface
+sentence-transformers
+chromadb
+fastapi
+uvicorn
+python-multipart
+streamlit
+pypdf
+python-dotenv
+transformers
+accelerate
+bitsandbytes
+google-generativeai
+pyngrok
+requests # Explicitly add requests as it's used in Streamlit

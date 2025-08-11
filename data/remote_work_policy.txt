@@ -1,0 +1,19 @@
+## Company Remote Work Policy
+
+**1. Eligibility for Remote Work**
+Employees whose roles are deemed suitable for remote work by their department head and HR may be eligible. Suitability is assessed based on job functions, performance history, and ability to maintain productivity outside the office environment. New employees are typically eligible for remote work after a successful probationary period of three months.
+
+**2. Work Location and Hours**
+Remote work must be performed from a location within the employee's country of residence. Employees are expected to maintain their standard working hours as agreed with their manager. Any changes to working hours must be approved in advance. Employees are responsible for maintaining a safe and productive work environment at their designated remote location.
+
+**3. Equipment and Connectivity**
+The company will provide essential equipment such as laptops and necessary software. Employees are responsible for ensuring a reliable internet connection at their remote work location. Reimbursement for internet service or utilities is not provided unless explicitly stated in an individual employment contract. Employees must ensure all company equipment is used exclusively for business purposes and is protected from unauthorized access.
+
+**4. Communication and Collaboration**
+Remote employees are expected to be available for communication during working hours via designated company tools (e.g., Slack, Google Meet, email). Regular check-ins with managers and team members are mandatory. Participation in virtual team meetings is required. Employees should strive to maintain strong collaboration with colleagues regardless of physical location.
+
+**5. Performance and Accountability**
+Performance expectations for remote employees are the same as for in-office employees. Managers will monitor performance through agreed-upon metrics and regular reviews. Failure to meet performance standards may result in a review of remote work arrangements, including potential termination of the arrangement or employment. All remote work is subject to review at any time.
+
+**6. Cybersecurity and Data Protection**
+All company data accessed remotely must be handled according to the company's data protection and cybersecurity policies. Employees must use company-provided VPN when accessing internal networks and must not store sensitive company data on personal devices. Reporting of any security incidents or data breaches must occur immediately.
